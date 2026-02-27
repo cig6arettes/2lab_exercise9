@@ -1,0 +1,29 @@
+userList = []
+
+print("\nMenu:", "\n1. Show Users", "\n2. Add User", "\n3. Update User", "\n4. Delete User", "\n5. Exit")
+
+while True:
+
+    userOperation = input("\nChoose operation: ")
+
+    if userOperation == "1":
+        print("\nList:", userList)
+    elif userOperation == "2":
+        userAdd = input("Add element: ")
+        userList.append(userAdd)
+        print("\nList: ", userList)
+    elif userOperation == "3":
+        indexNum = int(input("Choose element to update: "))
+        userUpdate = input("Update element: ")
+        userList[indexNum] = userUpdate
+        print("\nList: ", userList)
+    elif userOperation == "4":
+        userRemove = input("Remove element: ")
+        userList.remove(userRemove)
+        print("\nList: ", userList)
+    elif userOperation == "5":
+        break
+    else:
+        print("Operation not found. Try again.")
+        print("\nMenu:", "\n1. Show Users", "\n2. Add User", "\n3. Update User", "\n4. Delete User", "\n5. Exit")
+        continue
